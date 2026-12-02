@@ -352,6 +352,7 @@ Although LLMs are leading the next wave of AI revolution, the remarkable capabil
 - Scissorhands: Exploiting the Persistence of Importance Hypothesis for LLM KV Cache Compression at Test Time, <ins>NeurIPS, 2023</ins> [[Paper](https://arxiv.org/abs/2305.17118)]
 - Dynamic Context Pruning for Efficient and Interpretable Autoregressive Transformers, <ins>arXiv, 2023</ins> [[Paper](https://arxiv.org/abs/2305.15805)]
 - Dynamic-LLaVA: Efficient Multimodal Large Language Models via Dynamic Vision-language Context Sparsification, <ins>ICLR, 2025</ins> [[Paper](https://arxiv.org/abs/2412.00876)] [[Code](https://github.com/Osilly/dynamic_llava)]
+- Knowing When to Stop: Efficient Context Processing via Latent Sufficiency Signals, <ins>NeurIPS, 2025</ins> [[Paper](https://arxiv.org/abs/2502.01025)] [[Code](https://github.com/ruoyuxie/when-to-stop)]
 ### Efficient Architecture
 #### Efficient Attention
 ##### Sharing-based Attention
