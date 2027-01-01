@@ -323,6 +323,7 @@ Although LLMs are leading the next wave of AI revolution, the remarkable capabil
 - Mamba Drafters for Speculative Decoding, <ins>arXiv, 2025</ins> [[Paper](https://arxiv.org/abs/2506.01206)]
 - Accelerated Test-Time Scaling with Model-Free Speculative Sampling, <ins>arXiv, 2025</ins> [[Paper](https://arxiv.org/abs/2506.04708)]
 #### KV-Cache Optimization
+- Read Once, Loop Many: Fast Long-Context Decoding for Looped Language Models, <ins>arXiv, 2026</ins> [[Paper](https://arxiv.org/abs/2612.46794)] [[Code](https://github.com/ZhixuDu/ROLM)]
 - Compress, Gather, and Recompute: REFORMing Long-Context Processing in Transformers, <ins>arXiv, 2025</ins>  [[Paper](https://arxiv.org/abs/2506.01215)]
 - MEDA: Dynamic KV Cache Allocation for Efficient Multimodal Long-Context Inference, <ins>NAACL, 2025</ins>  [[Paper](https://arxiv.org/abs/2502.17599)]
 - CAKE: Cascading and Adaptive KV Cache Eviction with Layer Preferences, <ins>ICLR, 2025</ins>  [[Paper](https://openreview.net/forum?id=EQgEMAD4kv)]
